@@ -17,7 +17,8 @@
 			dio1-gpios = <&sixtron_connector_##port DIO4 GPIO_OPEN_DRAIN>; \
 			busy-gpios = <&sixtron_connector_##port DIO2 GPIO_OPEN_DRAIN>; \
 			spi-max-frequency = <DT_FREQ_M(8)>; \
-			dio2-tx-enable; \
+			dio2-tx-enable; /* Use DIO2 to drive an RF switch */ \
+			regulator-ldo; /* Use the internal LDO */ \
 		}; \
 	};
 
